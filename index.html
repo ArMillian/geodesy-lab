@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="hy">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c151b">
+  <title>Ժամանակակից գեոդեզիա · ՃՇՀԱՀ</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="geodesy-lab/app.css">
+  <link rel="stylesheet" href="geodesy-lab/landscapes.css">
+  <link rel="stylesheet" href="geodesy-lab/instruments.css">
+  <link rel="stylesheet" href="geodesy-lab/mapping.css">
+</head>
+<body>
+  <div id="deck">
+    <header class="mast">
+      <button id="home" class="brand" title="Տիտղոսաթերթ" aria-label="Տիտղոսաթերթ">
+        <svg viewBox="0 0 38 38" fill="none" aria-hidden="true"><path d="M3 29 16 5l7 13 4-6 9 17H3Z M8 29l10-16 9 16 M12 29l7-9 5 9" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/><path d="M1 33h36" stroke="currentColor"/></svg>
+        <span>Գեոդեզիայի լաբորատորիա</span>
+      </button>
+      <div class="mast-actions">
+        <button id="contents"><i data-i="grid"></i><span>Բովանդակություն</span></button>
+        <span class="mast-rule"></span>
+        <button id="motion" class="icon-button" aria-label="Նվազեցնել շարժումը" title="Նվազեցնել շարժումը"><i data-i="motion"></i></button>
+        <button id="fullscreen" class="icon-button" title="Լիաէկրան դիտում" aria-label="Լիաէկրան դիտում"><i data-i="expand"></i></button>
+      </div>
+    </header>
+    <main id="scene" aria-labelledby="slide-title">
+      <div id="stage"></div>
+      <div class="hero-shade"></div>
+      <div class="heading">
+        <div id="chapter"></div>
+        <h1 id="slide-title"></h1>
+        <p id="summary"></p>
+        <div id="hero-actions">
+          <button id="start">Մուտք լաբորատորիա <i data-i="arrow"></i></button>
+          <div class="student"><span>Խումբ՝ Շ61-1</span><span>ՈՒսանող՝ Արթուր Քոչարյան</span></div>
+        </div>
+      </div>
+      <div id="panel"></div>
+      <img id="university" src="geodesy-lab/assets/logo-arm.png" alt="Ճարտարապետության և շինարարության Հայաստանի ազգային համալսարան">
+    </main>
+    <footer>
+      <div class="rail">
+        <span class="page-number" aria-live="polite"><b id="current">01</b><span>/</span>09</span>
+        <nav id="progress" aria-label="Անցում սահիկի"></nav>
+        <div class="step-controls"><button id="prev" title="Նախորդ սահիկը" aria-label="Նախորդ սահիկը"><i data-i="left"></i></button><button id="next" title="Հաջորդ սահիկը" aria-label="Հաջորդ սահիկը"><i data-i="right"></i></button></div>
+      </div>
+      <div class="footer-info"><button id="sources"><i data-i="book"></i>Օգտագործված գրականություն</button><button id="notes"><i data-i="notes"></i>Ներկայացնողի նշումներ</button></div>
+    </footer>
+  </div>
+  <dialog id="dialog"><div class="dialog-header"><h2 id="dialog-title"></h2><button id="close" aria-label="Փակել" title="Փակել"><i data-i="close"></i></button></div><div id="dialog-content"></div></dialog>
+  <script>window.GeoSlides = {};</script>
+  <script src="geodesy-lab/assets/vendor/three.min.js"></script>
+  <script src="geodesy-lab/assets/landscapes/earth.js"></script>
+  <script src="geodesy-lab/motion.js"></script>
+  <script src="geodesy-lab/survey-field.js"></script>
+  <script src="geodesy-lab/instruments.js"></script>
+  <script src="geodesy-lab/landscapes.js"></script>
+  <script src="geodesy-lab/mapping.js"></script>
+  <script src="geodesy-lab/content.js"></script>
+  <script src="geodesy-lab/app.js"></script>
+</body>
+</html>
